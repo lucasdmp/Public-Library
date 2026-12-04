@@ -10,4 +10,4 @@ Free Claude skills and small tools by [Lucas Palma](https://www.linkedin.com/in/
 
 ## How to use a skill
 
-Download the skill's `SKILL.md`, attach it to a new Claude chat and follow the instructions in the skill's README.
+Open the skill's folder and follow its README. Each skill has a one-click download link.
