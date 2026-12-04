@@ -10,7 +10,7 @@ Claude fetches the four homepages, pulls out each headline and subheadline, blan
 
 1. **[Download the game file](https://github.com/lucasdmp/Public-Library/releases/download/whos-the-brand-game-v1/whos-the-brand-game.md)** (one click).
 2. Open a new chat in [Claude](https://claude.ai) (web search turned on) and attach the file.
-3. Type: *"Run this game. My site: yourbrand.com. Competitors: a.com, b.com, c.com."*
+3. Type: *"Run this game.*
 4. Play the game Claude builds next to the chat.
 
 If a site can't be read, Claude asks you to paste its hero text by hand or choose another competitor.
